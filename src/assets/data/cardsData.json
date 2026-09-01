@@ -80,6 +80,34 @@
     }
   },
   {
+    "id": "circo-mini",
+    "front": {
+      "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1788283166/La%20Troupe/circo-mini_h9tu1v.jpg",
+      "title": "Circo Mini",
+      "subtitle": "2 años",
+      "tag": "Infantil"
+    },
+    "back": {
+      "title": "Horarios",
+      "meta": "2 años",
+      "schedules": [
+        {
+          "day": "Martes",
+          "time": "16:30"
+        },
+        {
+          "day": "Jueves",
+          "time": "17:00"
+        }
+      ],
+      "action": {
+        "type": "external",
+        "route": "https://duoserendipia.com.ar/",
+        "label": "Más info"
+      }
+    }
+  },
+  {
     "id": "tela-adolescentes",
     "front": {
       "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1738004714/La%20Troupe/WhatsApp_Image_2025-01-27_at_12.33.30_PM_yshtzo.jpg",
@@ -381,6 +409,30 @@
           "day": "Jueves",
           "time": "11:00 a 12:00",
           "teacher": "A confirmar"
+        }
+      ],
+      "action": {
+        "type": "external",
+        "route": "https://duoserendipia.com.ar/",
+        "label": "Más info"
+      }
+    }
+  },
+  {
+    "id": "improvisacion-teatro-adultos",
+    "front": {
+      "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1788283321/La%20Troupe/impro-teatral_k9yqaa.png",
+      "title": "Improvisación de Teatro",
+      "subtitle": "Adultos",
+      "tag": "Teatro"
+    },
+    "back": {
+      "title": "Horarios",
+      "meta": "Adultos",
+      "schedules": [
+        {
+          "day": "Jueves",
+          "time": "19:00"
         }
       ],
       "action": {
