@@ -359,35 +359,5 @@
         "label": "Más info"
       }
     }
-  },
-  {
-    "id": "yoga",
-    "front": {
-      "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1785492999/La%20Troupe/pexels-koolshooters-6246650_ws1chs.jpg",
-      "title": "Yoga",
-      "subtitle": "",
-      "tag": "Bienestar"
-    },
-    "back": {
-      "title": "Horarios",
-      "meta": "Adultos",
-      "schedules": [
-        {
-          "day": "Jueves",
-          "time": "10:00 a 11:00",
-          "teacher": "A confirmar"
-        },
-        {
-          "day": "Jueves",
-          "time": "11:00 a 12:00",
-          "teacher": "A confirmar"
-        }
-      ],
-      "action": {
-        "type": "external",
-        "route": "https://duoserendipia.com.ar/",
-        "label": "Más info"
-      }
-    }
   }
 ]
