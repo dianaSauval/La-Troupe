@@ -387,29 +387,5 @@
         "label": "Más info"
       }
     }
-  },
-  {
-    "id": "improvisacion-teatro-adultos",
-    "front": {
-      "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1788283321/La%20Troupe/impro-teatral_k9yqaa.png",
-      "title": "Improvisación de Teatro",
-      "subtitle": "Adultos",
-      "tag": "Teatro"
-    },
-    "back": {
-      "title": "Horarios",
-      "meta": "Adultos",
-      "schedules": [
-        {
-          "day": "Jueves",
-          "time": "19:00"
-        }
-      ],
-      "action": {
-        "type": "external",
-        "route": "https://duoserendipia.com.ar/",
-        "label": "Más info"
-      }
-    }
   }
 ]
