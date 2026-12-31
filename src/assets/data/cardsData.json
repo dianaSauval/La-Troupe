@@ -1,22 +1,52 @@
 [
   {
-    "id": "circo-peques",
+    "id": "circo-mini",
     "front": {
-      "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1737980182/La%20Troupe/circoInfantes_qtehcp.jpg",
-      "title": "Circo Peques",
-      "subtitle": "3 a 5 años",
+      "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1788283166/La%20Troupe/circo-mini_h9tu1v.jpg",
+      "title": "Circo Mini",
+      "subtitle": "2 y 3 años",
       "tag": "Infantil"
     },
     "back": {
       "title": "Horarios",
-      "meta": "3 a 5 años",
+      "meta": "2 y 3 años",
       "schedules": [
-        { "day": "Lunes", "time": "16:30 a 17:30", "teacher": "Agos" },
-        { "day": "Martes", "time": "16:30 a 17:30", "teacher": "Mel" },
-        { "day": "Miércoles", "time": "16:30 a 17:30", "teacher": "Agos" },
-        { "day": "Viernes", "time": "16:30 a 17:30", "teacher": "Agos" },
-        { "day": "Sábado", "time": "10:00 a 11:00", "teacher": "Vicki C." },
-        { "day": "Sábado", "time": "11:15 a 12:15", "teacher": "Vicki C." }
+        {
+          "day": "Martes",
+          "time": "17:30"
+        },
+        {
+          "day": "Jueves",
+          "time": "17:30"
+        }
+      ],
+      "action": {
+        "type": "external",
+        "route": "https://duoserendipia.com.ar/",
+        "label": "Más info"
+      }
+    }
+  },
+  {
+    "id": "circo-peques",
+    "front": {
+      "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1737980182/La%20Troupe/circoInfantes_qtehcp.jpg",
+      "title": "Circo Peques",
+      "subtitle": "4 a 6 años",
+      "tag": "Infantil"
+    },
+    "back": {
+      "title": "Horarios",
+      "meta": "4 a 6 años",
+      "schedules": [
+        {
+          "day": "Martes",
+          "time": "17:30"
+        },
+        {
+          "day": "Jueves",
+          "time": "17:30"
+        }
       ],
       "action": {
         "type": "external",
@@ -30,74 +60,20 @@
     "front": {
       "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1737980182/La%20Troupe/circoInfantes_qtehcp.jpg",
       "title": "Circo Infantil",
-      "subtitle": "6 a 9 años",
+      "subtitle": "7 a 10 años",
       "tag": "Infantil"
     },
     "back": {
       "title": "Horarios",
-      "meta": "6 a 9 años",
-      "schedules": [
-        { "day": "Lunes", "time": "17:15 a 18:45", "teacher": "Maia y Mel" },
-        { "day": "Lunes", "time": "19:00 a 20:30", "teacher": "Maia y Mel" },
-        {
-          "day": "Martes",
-          "time": "17:30 a 18:45",
-          "teacher": "Vicki C. y Eli"
-        },
-        {
-          "day": "Martes",
-          "time": "19:00 a 20:30",
-          "teacher": "Vicki C. y Eli"
-        },
-        {
-          "day": "Miércoles",
-          "time": "17:15 a 18:45",
-          "teacher": "Maia y Mel"
-        },
-        {
-          "day": "Miércoles",
-          "time": "19:00 a 20:30",
-          "teacher": "Maia y Mel"
-        },
-        {
-          "day": "Jueves",
-          "time": "17:45 a 18:45",
-          "teacher": "Vicki C. y Eli"
-        },
-        {
-          "day": "Jueves",
-          "time": "19:00 a 20:30",
-          "teacher": "Vicki C. y Eli"
-        },
-        { "day": "Sábado", "time": "10:00 a 11:30", "teacher": "Juana y Mica" },
-        { "day": "Sábado", "time": "11:45 a 13:15", "teacher": "Juana y Mica" }
-      ],
-      "action": {
-        "type": "external",
-        "route": "https://duoserendipia.com.ar/",
-        "label": "Más info"
-      }
-    }
-  },
-  {
-    "id": "circo-mini",
-    "front": {
-      "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1788283166/La%20Troupe/circo-mini_h9tu1v.jpg",
-      "title": "Circo Mini",
-      "subtitle": "2 años",
-      "tag": "Infantil"
-    },
-    "back": {
-      "title": "Horarios",
-      "meta": "2 años",
+      "meta": "7 a 10 años",
       "schedules": [
         {
           "day": "Martes",
-          "time": "16:30"
+          "time": "18:00"
         },
         {
           "day": "Jueves",
-          "time": "17:00"
+          "time": "18:00"
         }
       ],
       "action": {
@@ -112,16 +88,28 @@
     "front": {
       "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1738004714/La%20Troupe/WhatsApp_Image_2025-01-27_at_12.33.30_PM_yshtzo.jpg",
       "title": "Tela Adolescentes",
-      "subtitle": "+10",
+      "subtitle": "11 a 16 años",
       "tag": "Adolescentes"
     },
     "back": {
       "title": "Horarios",
-      "meta": "Adolescentes (+10)",
+      "meta": "11 a 16 años",
       "schedules": [
-        { "day": "Martes", "time": "18:00 a 20:00", "teacher": "Juana" },
-        { "day": "Miércoles", "time": "18:00 a 20:00", "teacher": "Juana" },
-        { "day": "Viernes", "time": "18:00 a 20:00", "teacher": "Agus" }
+        {
+          "day": "Lunes",
+          "time": "18:00",
+          "teacher": "Juana"
+        },
+        {
+          "day": "Martes",
+          "time": "18:00",
+          "teacher": "Juana"
+        },
+        {
+          "day": "Miércoles",
+          "time": "18:00",
+          "teacher": "Juana"
+        }
       ],
       "action": {
         "type": "external",
@@ -135,14 +123,18 @@
     "front": {
       "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1737980487/La%20Troupe/trapeAdolescente_z6h0mj.jpg",
       "title": "Trapecio Adolescentes",
-      "subtitle": "+10",
+      "subtitle": "11 a 16 años",
       "tag": "Adolescentes"
     },
     "back": {
       "title": "Horarios",
-      "meta": "Adolescentes (+10)",
+      "meta": "11 a 16 años",
       "schedules": [
-        { "day": "Miércoles", "time": "18:00 a 20:00", "teacher": "Ali" }
+        {
+          "day": "Miércoles",
+          "time": "18:00",
+          "teacher": "Alihuén"
+        }
       ],
       "action": {
         "type": "external",
@@ -155,15 +147,19 @@
     "id": "tela-trapecio-adolescentes",
     "front": {
       "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1785492841/La%20Troupe/pexels-kobby-katalist-1112446271-23638617_j7is6g.jpg",
-      "title": "tela y trapecio adolescentes",
-      "subtitle": "+10",
+      "title": "Trapecio y Tela",
+      "subtitle": "Adolescentes · 11 a 16 años",
       "tag": "Adolescentes"
     },
     "back": {
       "title": "Horarios",
-      "meta": "Adolescentes (+10)",
+      "meta": "Adolescentes · 11 a 16 años",
       "schedules": [
-        { "day": "Sabado", "time": "10:00 a 12:00", "teacher": "Juana" }
+        {
+          "day": "Sábado",
+          "time": "10:00",
+          "teacher": "Male"
+        }
       ],
       "action": {
         "type": "external",
@@ -173,23 +169,27 @@
     }
   },
   {
-    "id": "tela-adultos",
+    "id": "tela-avanzado",
     "front": {
       "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1767795032/La%20Troupe/tela_jeiomy.jpg",
-      "title": "Tela Adultos",
-      "subtitle": "",
+      "title": "Tela Avanzado",
+      "subtitle": "Adultos (+16 años)",
       "tag": "Adultos"
     },
     "back": {
       "title": "Horarios",
-      "meta": "Adultos",
+      "meta": "Adultos (+16 años)",
       "schedules": [
-        { "day": "Lunes", "time": "18:00 a 20:00", "teacher": "Meru" },
-        { "day": "Martes", "time": "18:00 a 20:00", "teacher": "Agus" },
-        { "day": "Jueves", "time": "10:00 a 12:00", "teacher": "Agus" },
-        { "day": "Jueves", "time": "18:00 a 20:00", "teacher": "Agus" },
-        { "day": "Viernes", "time": "18:00 a 20:00", "teacher": "Meru" },
-        { "day": "Sábado", "time": "10:00 a 12:00", "teacher": "Agus y Meru" }
+        {
+          "day": "Martes",
+          "time": "18:30",
+          "teacher": "Agus"
+        },
+        {
+          "day": "Jueves",
+          "time": "18:30",
+          "teacher": "Agus"
+        }
       ],
       "action": {
         "type": "external",
@@ -199,112 +199,36 @@
     }
   },
   {
-    "id": "trapecio-adultos",
+    "id": "tela-multinivel",
     "front": {
-      "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1737980377/La%20Troupe/trapeDance_qkimci.jpg",
-      "title": "Trapecio Adultos",
-      "subtitle": "",
+      "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1767795032/La%20Troupe/tela_jeiomy.jpg",
+      "title": "Tela Multinivel",
+      "subtitle": "Adultos (+16 años)",
       "tag": "Adultos"
     },
     "back": {
       "title": "Horarios",
-      "meta": "Adultos",
-      "schedules": [
-        { "day": "Martes", "time": "20:00 a 22:00", "teacher": "Alihuen" },
-        { "day": "Jueves", "time": "20:00 a 22:00", "teacher": "Alihuen" }
-      ],
-      "action": {
-        "type": "external",
-        "route": "https://duoserendipia.com.ar/",
-        "label": "Más info"
-      }
-    }
-  },
-  {
-    "id": "trape-aro-adultos",
-    "front": {
-      "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1781304565/La%20Troupe/trape-y-aro_fxsbch.jpg",
-      "title": "Trape y Aro Adultos",
-      "subtitle": "",
-      "tag": "Adultos"
-    },
-    "back": {
-      "title": "Horarios",
-      "meta": "Adultos",
-      "schedules": [
-        { "day": "Sábado", "time": "10:00 a 12:00", "teacher": "Clari" }
-      ],
-      "action": {
-        "type": "external",
-        "route": "https://duoserendipia.com.ar/",
-        "label": "Más info"
-      }
-    }
-  },
-  {
-    "id": "tela-aro-adultos",
-    "front": {
-      "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1738795505/La%20Troupe/tela_mhefkm.jpg",
-      "title": "Tela y Aro Adultos",
-      "subtitle": "",
-      "tag": "Adultos"
-    },
-    "back": {
-      "title": "Horarios",
-      "meta": "Adultos",
-      "schedules": [
-        { "day": "Jueves", "time": "20:00 a 22:00", "teacher": "Maia" }
-      ],
-      "action": {
-        "type": "external",
-        "route": "https://duoserendipia.com.ar/",
-        "label": "Más info"
-      }
-    }
-  },
-  {
-    "id": "tela-principiantes",
-    "front": {
-      "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1737979913/La%20Troupe/telaPrincipiantes_oknyot.jpg",
-      "title": "Tela Principiantes",
-      "subtitle": "Adultos",
-      "tag": "Principiantes"
-    },
-    "back": {
-      "title": "Horarios",
-      "meta": "Adultos (Principiantes)",
-      "schedules": [
-        { "day": "Miércoles", "time": "18:00 a 20:00", "teacher": "Juana" }
-      ],
-      "action": {
-        "type": "external",
-        "route": "https://duoserendipia.com.ar/",
-        "label": "Más info"
-      }
-    }
-  },
-  {
-    "id": "pole-aereo",
-    "front": {
-      "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1754557209/La%20Troupe/pole-aereo_a9ygzt.jpg",
-      "title": "Pole Aéreo",
-      "subtitle": "",
-      "tag": "Aéreo"
-    },
-    "back": {
-      "title": "Horarios",
-      "meta": "Adultos",
+      "meta": "Adultos (+16 años)",
       "schedules": [
         {
           "day": "Lunes",
-          "time": "20:00 a 22:00",
+          "time": "18:00",
+          "teacher": "Lourdes"
+        },
+        {
+          "day": "Martes",
+          "time": "20:00",
           "teacher": "Juana"
         },
         {
-          "day": "Viernes",
-          "time": "18:00 a 20:00",
-          "teacher": "Juana",
-          "note": "Compartido con Tela Adultos"
+          "day": "Miércoles",
+          "time": "18:00",
+          "teacher": "Lourdes"
+        },
+        {
+          "day": "Jueves",
+          "time": "20:00",
+          "teacher": "Juana"
         }
       ],
       "action": {
@@ -319,67 +243,108 @@
     "front": {
       "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1737979735/La%20Troupe/integral2_hkocqj.jpg",
       "title": "Integral Aéreo",
-      "subtitle": "tela, trapecio y aro",
-      "tag": "Aéreo"
+      "subtitle": "Adultos (+16 años) · Tela, trapecio y aro",
+      "tag": "Adultos"
     },
     "back": {
       "title": "Horarios",
-      "meta": "Adultos",
-      "schedules": [
-        { "day": "Lunes", "time": "20:00 a 22:00", "teacher": "Meru" },
-        { "day": "Miércoles", "time": "20:00 a 22:00", "teacher": "Meru" }
-      ],
-      "action": {
-        "type": "external",
-        "route": "https://duoserendipia.com.ar/",
-        "label": "Más info"
-      }
-    }
-  },
-  {
-    "id": "flexibilidad",
-    "front": {
-      "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1746806505/La%20Troupe/tela_flexi_ksjv4n.jpg",
-      "title": "Flexibilidad",
-      "subtitle": "",
-      "tag": "Entrenamiento"
-    },
-    "back": {
-      "title": "Horarios",
-      "meta": "Adultos",
-      "schedules": [
-        { "day": "Viernes", "time": "20:30 a 22:00", "teacher": "Meru" }
-      ],
-      "action": {
-        "type": "external",
-        "route": "https://duoserendipia.com.ar/",
-        "label": "Más info"
-      }
-    }
-  },
-  {
-    "id": "acrobacia-de-suelo",
-    "front": {
-      "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1777653905/La%20Troupe/acrobacia_ze8t5c.jpg",
-      "title": "Acrobacia de Suelo",
-      "subtitle": "Multinivel",
-      "tag": "Entrenamiento"
-    },
-    "back": {
-      "title": "Horarios",
-      "meta": "Acrobacia de suelo · Multinivel",
+      "meta": "Adultos (+16 años) · Tela, trapecio y aro",
       "schedules": [
         {
-          "day": "Jueves",
-          "time": "10:00 a 12:00",
-          "teacher": "Clari"
+          "day": "Lunes",
+          "time": "20:00",
+          "teacher": "Maia"
+        },
+        {
+          "day": "Miércoles",
+          "time": "20:00",
+          "teacher": "Maia"
         }
       ],
-      "description": [
-        "Entrenamiento integral: fuerza y flexibilidad",
-        "Técnicas en suelo, mini tramp y airtrack",
-        "Laboratorio de movimiento",
-        "Espacio multinivel"
+      "action": {
+        "type": "external",
+        "route": "https://duoserendipia.com.ar/",
+        "label": "Más info"
+      }
+    }
+  },
+  {
+    "id": "trape-aro-adultos",
+    "front": {
+      "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1781304565/La%20Troupe/trape-y-aro_fxsbch.jpg",
+      "title": "Trapecio y Aro",
+      "subtitle": "Adultos (+16 años)",
+      "tag": "Adultos"
+    },
+    "back": {
+      "title": "Horarios",
+      "meta": "Adultos (+16 años)",
+      "schedules": [
+        {
+          "day": "Sábado",
+          "time": "10:00 a 12:00",
+          "teacher": "Clara"
+        }
+      ],
+      "action": {
+        "type": "external",
+        "route": "https://duoserendipia.com.ar/",
+        "label": "Más info"
+      }
+    }
+  },
+  {
+    "id": "trapecio-adultos",
+    "front": {
+      "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1737980377/La%20Troupe/trapeDance_qkimci.jpg",
+      "title": "Trapecio Adultos",
+      "subtitle": "Adultos (+16 años)",
+      "tag": "Adultos"
+    },
+    "back": {
+      "title": "Horarios",
+      "meta": "Adultos (+16 años)",
+      "schedules": [
+        {
+          "day": "Martes",
+          "time": "20:00",
+          "teacher": "Alihuén"
+        },
+        {
+          "day": "Jueves",
+          "time": "20:00",
+          "teacher": "Alihuén"
+        }
+      ],
+      "action": {
+        "type": "external",
+        "route": "https://duoserendipia.com.ar/",
+        "label": "Más info"
+      }
+    }
+  },
+  {
+    "id": "pole-aereo",
+    "front": {
+      "image": "https://res.cloudinary.com/dkdhdy9e5/image/upload/v1754557209/La%20Troupe/pole-aereo_a9ygzt.jpg",
+      "title": "Pole Aéreo",
+      "subtitle": "Adultos (+16 años)",
+      "tag": "Adultos"
+    },
+    "back": {
+      "title": "Horarios",
+      "meta": "Adultos (+16 años)",
+      "schedules": [
+        {
+          "day": "Lunes",
+          "time": "20:00",
+          "teacher": "Juana"
+        },
+        {
+          "day": "Miércoles",
+          "time": "20:00",
+          "teacher": "Juana"
+        }
       ],
       "action": {
         "type": "external",
